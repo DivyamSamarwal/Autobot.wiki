@@ -18,3 +18,7 @@
 
 **3. Guess**
 > ![Guess](https://cdn.discordapp.com/attachments/865177734510411816/930777327401590824/unknown.png)
+
+
+**4. Imagine**
+> Usage `prefix`imagine `<arguments>`
