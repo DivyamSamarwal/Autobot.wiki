@@ -9,6 +9,8 @@
 **1. 8ball**
 > Usage `prefix`8ball `your question`
 ![8ball](https://cdn.discordapp.com/attachments/865177734510411816/930774409516576778/unknown.png)
+
+
 **2. Happy**
 > Usage `prefix`happy
 ![Happy](https://cdn.discordapp.com/attachments/865177734510411816/930776244264501279/unknown.png) 
