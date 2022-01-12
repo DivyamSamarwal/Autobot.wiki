@@ -6,3 +6,6 @@ To change prefix type `<default prefix>`changeprefix`<new prefix>`.
 ![Changeprefix](https://cdn.discordapp.com/attachments/865177734510411816/930771823208063006/unknown.png)
 
 ## Fun Commands🎁
+**1. 8ball**
+> Usage `prefix`8ball `your question`
+![8ball](https://cdn.discordapp.com/attachments/865177734510411816/930774409516576778/unknown.png)
