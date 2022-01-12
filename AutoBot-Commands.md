@@ -23,3 +23,7 @@
 **4. Imagine**
 > Usage `prefix`imagine `<arguments>`
 ![Imagine](https://cdn.discordapp.com/attachments/865177734510411816/930780910008295454/unknown.png)
+
+**5. Giveaway**
+> Usage `prefix`giveaway
+![Giveaway](https://cdn.discordapp.com/attachments/865177734510411816/930784765215379456/unknown.png)
