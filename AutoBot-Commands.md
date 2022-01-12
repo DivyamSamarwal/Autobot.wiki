@@ -14,3 +14,7 @@
 **2. Happy**
 > Usage `prefix`happy
 ![Happy](https://cdn.discordapp.com/attachments/865177734510411816/930776244264501279/unknown.png) 
+
+
+**3. Guess**
+> ![Guess](https://cdn.discordapp.com/attachments/865177734510411816/930777327401590824/unknown.png)
