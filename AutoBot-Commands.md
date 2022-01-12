@@ -2,4 +2,4 @@
 
 
 ## Change Prefix⚙️
-ok
+To change prefix type `<default prefix>`changeprefix`<new prefix>`.
