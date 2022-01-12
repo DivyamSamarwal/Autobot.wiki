@@ -22,3 +22,4 @@
 
 **4. Imagine**
 > Usage `prefix`imagine `<arguments>`
+![Imagine](https://cdn.discordapp.com/attachments/865177734510411816/930780910008295454/unknown.png)
